@@ -1,3 +1,5 @@
+<img src="icon.png" width="96" alt="NoSight icon">
+
 # NoSight
 Putting tape over your webcam won't help you but this will.
 
